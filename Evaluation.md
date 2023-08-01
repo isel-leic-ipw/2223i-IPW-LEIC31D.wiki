@@ -1,23 +1,31 @@
-# Avaliação em Introdução à Programação na Web
+# Assessment in Introduction to Web Programming
 
-## Época normal e de recurso
+## Regular and appeal season
 
-Os resultados da aprendizagem são avaliados individualmente nas seguintes componentes: teste [T] + trabalhos práticos [P].
+Learning outcomes are assessed individually in the following components: test [T] + practical work [P].
 
-A nota final será a melhor classificação obtida através da seguinte fórmula:
+The final grade will be the best grade obtained through the following formula:
 
 * 40% [T] + 60% [E+P]
 
-Detalhe de cada componente da avaliação:
+Details for each assessment component:
 
-* [T] **1 Teste** realizado na época normal de exames. Na época de recurso poderá ser repetido o teste.
-* [E] **Série de Exercícios** com entrega individual.
-* [P] **trabalho prático** com 3 partes. A classificação individual de cada elemento do grupo será apurada em discussões dos trabalhos realizadas durante o semestre.
+* [T] **1 Test** carried out during the normal exam period. The test may be repeated in the appeal season.
+* [E] **Exercise Series** with individual delivery.
+* [P] **Practical work** with 3 parts. The individual grade for each group element will be determined in an oral discussions, focused on the assignments carried out during the semester.
 
-**Para ser aprovado na disciplina, o aluno deverá verificar todas as condições seguintes**:
+**To pass the course, the student must meet all of the following conditions**:
 
-* A média ponderada de todas as componentes tem que ser superior a 9,5.
+* The weighted average of all components must be greater than 9.5.
 
-* Cada uma das partes do trabalho tem que ser entregue até à data limite e tem de ter uma classificação superior a 9,5.
+* Each part of the work must be delivered till its deadline, and must have a grade greater than 9.5.
 
-* Nota do testes tem que ser igual ou superior a 9,5 valores.
+* Test grade must be equal to or greater than 9.5.
+
+## <a name="EE">Special Season</a>
+
+Assessment in the IPW special season exam has rules similar to the regular season.
+
+The theoretical component [T] consists of a written test carried out on the date of the special examination period.
+
+The practical component [P] is carried out individually. It has an [autonomous statement](IPW_IP-2223-1-EE) and must be delivered before doing the written test, on the deadline date defined in the corresponding statement.
