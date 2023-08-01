@@ -27,3 +27,7 @@
 - **Due date**: 15/01/2023-23h59.
 
 ---
+
+## [Special Season Exam](IPW_IP-2223-1-EE)
+
+- **Due date**: 05/09/2023-23h59.
